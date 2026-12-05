@@ -1,0 +1,47 @@
+# Cheimon's Redemption
+
+A Friday Night Funkin' mod for Psych Engine 1.0.4, in five Parts.
+
+**Download:** https://github.com/BobBobberson96/cheimons-redemption/releases/latest
+
+```
+CHEIMON'S REDEMPTION
+A Friday Night Funkin' mod for Psych Engine 1.0.4, set in the Aurvandillian System.
+
+HOW TO INSTALL
+1. Download Psych Engine 1.0.4 for your computer:
+   https://github.com/ShadowMario/FNF-PsychEngine/releases/tag/1.0.4
+2. Unzip Psych Engine into a NEW folder of its own (for example "Cheimon's Redemption Part N").
+3. Copy the "CheimonsRedemption" folder from this zip into that Psych Engine's "mods" folder,
+   so you end up with:  <your Psych folder>/mods/CheimonsRedemption/pack.json
+4. Start Psych Engine. The mod loads on its own.
+
+IMPORTANT: every Part uses the same folder name, "CheimonsRedemption". Give each Part its
+own separate copy of Psych Engine, or one Part will overwrite another.
+
+CREDITS
+Mod by BobBobberson96: characters, story, songs, charts and art.
+
+Borrowed assets, with thanks to their creators:
+- Digital Hourglass, creator of Pluto's Reprisal: the Solar System characters' sprites,
+  the Solar and Fog Notes, Jupiter's fog, voices and sound effects.
+  https://www.youtube.com/channel/UCyVyj6AfoO4ojNoEo-RKe3g
+- Hydrixian, creator of Neiro's Retaliation: the Ice Notes and their frost effect.
+  https://www.youtube.com/@DeltaHydrixian
+- Lanny, creator of Global Gambling: voices and sound effects.
+  https://www.youtube.com/@thereallannyisawesome
+- Saulo, creator of Verenos' Revenge: voices.
+  https://www.youtube.com/channel/UClV-vOMLCR-RhVxAci6Bs6Q
+- HenryTheRepriser, creator of Elements Showdown: voices.
+  https://www.youtube.com/channel/UC8qJlFL4ZW1m11TJdcraoaQ
+- Psych Engine by ShadowMario and the Psych Engine team.
+- Friday Night Funkin' by ninjamuffin99, PhantomArcade, kawaisprite and evilsk8r (the Funkin' Crew).
+
+The Pluto's Reprisal characters appear here as guests. Their events in this mod are
+NOT canon to Digital Hourglass's universe.
+
+If you made one of the borrowed assets and want it removed, open an issue on the mod's
+GitHub page and it will be swapped out.
+
+Website: https://bobbobberson96.github.io/custom-systems/
+```
