@@ -42,8 +42,16 @@ Borrowed assets, with thanks to their creators:
 The Pluto's Reprisal characters appear here as guests. Their events in this mod are
 NOT canon to Digital Hourglass's universe.
 
-If you made one of the borrowed assets and want it removed, open an issue on the mod's
-GitHub page and it will be swapped out.
+FAN WORK NOTICE
+This is an unofficial, free, non-commercial fan mod. It is not affiliated with or endorsed
+by Digital Hourglass, Lanny, HenryTheRepriser, Saulo, Hydrixian, ninjamuffin99, or the
+Psych Engine team. Every borrowed character, sprite, sound and voice remains the property
+of its original creator, and is used here with credit, not as a claim of ownership.
+
+If you made one of the borrowed assets and want it removed or changed, leave a message on
+the Message Wall of EnthralledGerbil190 on the Funkipedia Mods Wiki
+(https://fridaynightfunking.fandom.com/wiki/User:EnthralledGerbil190) or open an issue on
+the mod's page. It will be swapped out promptly, no questions asked.
 
 Website: https://bobbobberson96.github.io/custom-systems/
 ```
