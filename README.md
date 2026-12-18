@@ -1,5 +1,7 @@
 # Cheimon's Redemption
 
+**THIS MOD IS IN BETA. THINGS ARE BOUND TO CHANGE.**
+
 A Friday Night Funkin' mod for Psych Engine 1.0.4, in five Parts.
 
 **Download:** https://github.com/BobBobberson96/cheimons-redemption/releases/latest
