@@ -8,6 +8,10 @@ A Friday Night Funkin' mod for Psych Engine 1.0.4, in five Parts.
 
 **Wiki:** I'm [EnthralledGerbil190](https://fridaynightfunking.fandom.com/wiki/User:EnthralledGerbil190) on the Funkipedia Mods Wiki.
 
+## Website
+
+I recommend browsing through the [website](https://bobbobberson96.github.io/custom-systems/) paired with this mod to understand mechanics and characters.
+
 ```
 CHEIMON'S REDEMPTION
 A Friday Night Funkin' mod for Psych Engine 1.0.4, set in the Aurvandillian System.
